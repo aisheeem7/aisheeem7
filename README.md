@@ -212,7 +212,6 @@ const aishee = {
 1. Pushed to [aisheeem7/aishee-portfolio](https://github.com/aisheeem7/aishee-portfolio)
 2. Pushed to [aisheeem7/my-meal-prep](https://github.com/aisheeem7/my-meal-prep)
 3. Pushed to [aisheeem7/eventra](https://github.com/aisheeem7/eventra)
-4. Pushed to [aisheeem7/focusguard-ai](https://github.com/aisheeem7/focusguard-ai)
 <!--END_SECTION:activity-->
 
 ---
