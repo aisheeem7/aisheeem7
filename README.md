@@ -210,7 +210,6 @@ const aishee = {
 
 <!--START_SECTION:activity-->
 1. Pushed to [aisheeem7/aishee-portfolio](https://github.com/aisheeem7/aishee-portfolio)
-2. Pushed to [aisheeem7/my-meal-prep](https://github.com/aisheeem7/my-meal-prep)
 <!--END_SECTION:activity-->
 
 ---
